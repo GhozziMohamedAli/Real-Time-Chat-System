@@ -1,0 +1,45 @@
+/* Make the messages look like speech bubbles */
+.list-cell {
+    -fx-padding: 5;
+    -fx-background-color: transparent;
+    -fx-font-size: 14px;
+}
+
+/* Give the input box a nice look */
+.text-field {
+    -fx-padding: 10;
+    -fx-border-radius: 20;
+    -fx-background-radius: 20;
+}
+
+/* Highlight the send button */
+.button {
+    -fx-background-radius: 20;
+    -fx-padding: 5 20;
+    -fx-background-color: #2ecc71;
+}
+
+.top-bar {
+    -fx-background-color: #2c3e50;
+}
+
+.top-bar .label {
+    -fx-text-fill: white;
+}
+
+/* Red Logout Button */
+#logout-btn {
+    -fx-background-color: #c0392b;
+}
+
+#logout-btn:hover {
+    -fx-background-color: #e74c3c;
+}
+
+.list-view .list-cell {
+    -fx-border-color: transparent transparent #eeeeee transparent;
+}
+.list-view .list-cell:selected {
+    -fx-background-color: #d1e8ff;
+    -fx-text-fill: black;
+}
